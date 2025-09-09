@@ -1,0 +1,191 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: #181818;
+  color: #fafafa;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+.pantalla {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 6em;
+}
+#btn-jugar {
+  padding: 1em 2em;
+  font-size: 1.2em;
+  background: #222;
+  color: #fafafa;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+#btn-jugar:hover {
+  background: #444;
+}
+#tablero-juego {
+  background: #222;
+  border-radius: 12px;
+  box-shadow: 0 0 24px #000a;
+  display: block;
+}
+#btn-editar-nivel {
+  padding: 1em 2em;
+  font-size: 1.2em;
+  background: #222;
+  color: #fafafa;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 1em;
+}
+#btn-editar-nivel:hover {
+  background: #444;
+}
+#pantalla-editor {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+#editor-panel-izq {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1em;
+  margin-right: 2em;
+}
+#editor-panel-izq .btn-menu {
+  width: 140px;
+  margin-top: 0;
+}
+.control-tamanio {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  margin-bottom: 0.5em;
+  width: 140px;
+}
+.control-tamanio label {
+  color: #fafafa;
+  font-size: 1em;
+  margin-bottom: 0.2em;
+}
+.control-tamanio input[type="range"] {
+  width: 100%;
+  margin-bottom: 0.2em;
+}
+.control-tamanio input[type="number"] {
+  width: 4em;
+  align-self: flex-end;
+}
+#canvas-editor {
+  background: #222;
+  border-radius: 12px;
+  box-shadow: 0 0 24px #000a;
+  display: block;
+}
+#editor-controles {
+  margin-top: 1.5em;
+  display: flex;
+  gap: 1.5em;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+#editor-controles label {
+  color: #fafafa;
+  font-size: 1em;
+  margin-right: 0.5em;
+}
+#editor-controles input, #editor-controles select, #editor-controles button {
+  font-size: 1em;
+  padding: 0.3em 0.7em;
+  border-radius: 6px;
+  border: none;
+  margin-right: 0.5em;
+}
+#editor-controles button {
+  background: #222;
+  color: #fafafa;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+#editor-controles button:hover {
+  background: #444;
+}
+.btn-menu, #btn-jugar, #btn-editar-nivel, #btn-volver-menu-editor {
+  padding: 1em 2em;
+  font-size: 1.2em;
+  background: #222;
+  color: #fafafa;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 1em;
+}
+.btn-menu:hover, #btn-jugar:hover, #btn-editar-nivel:hover, #btn-volver-menu-editor:hover {
+  background: #444;
+}
+#editor-bottom-bar {
+  width: 100vw;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 2em;
+  position: absolute;
+  bottom: 2em;
+  left: 0;
+  z-index: 10;
+}
+#contador-fragmentos-editor {
+  color: #7ee7ff;
+  font-size: 1.2em;
+  font-family: monospace;
+  background: rgba(32,32,32,0.7);
+  padding: 0.3em 1em;
+  border-radius: 10px;
+}
+#editor-panel-der {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.2em;
+  margin-left: 2em;
+}
+.control-sol {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 0.5em;
+  width: 180px;
+}
+.control-sol label {
+  color: #fafafa;
+  font-size: 1em;
+  margin-bottom: 0.2em;
+}
+.control-sol input[type="range"] {
+  width: 100%;
+  margin-bottom: 0.2em;
+}
+.control-sol input[type="number"], .control-sol select {
+  width: 5em;
+  align-self: flex-end;
+  font-size: 1em;
+  padding: 0.3em 0.7em;
+  border-radius: 6px;
+  border: none;
+}
